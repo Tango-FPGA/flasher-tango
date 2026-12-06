@@ -1,6 +1,6 @@
 # flasher-tango -- the Tango FPGA firmware installer
 
-**Version 2026-11-15** (date code `20261115`)
+**Version 2026-12-06** (date code `20261206`)
 
 flasher-tango is a web page that installs the **Tango FPGA** firmware on the **BL616** microcontroller of the
 **Sipeed Tang Console 138K**. It runs in Chrome or Edge on a desktop or laptop computer and talks to the board over
@@ -10,6 +10,12 @@ USB. There is nothing to install.
 
 The Tango FPGA guides are in the [docs-tango wiki](https://github.com/Tango-FPGA/docs-tango/wiki). The firmware itself
 is [firmware-tango](https://github.com/Tango-FPGA/firmware-tango).
+
+## Support and news
+
+Support Tango FPGA and get news on the latest updates and core releases at https://www.patreon.com/cw/TangoFPGA
+
+Guides and documentation: the [Tango FPGA wiki](https://github.com/Tango-FPGA/docs-tango/wiki).
 
 ## What it does
 
